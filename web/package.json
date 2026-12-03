@@ -12,9 +12,24 @@
     "@observablehq/framework": "^1.13.4"
   },
   "devDependencies": {
-    "rimraf": "^5.0.5"
+    "rimraf": "^6.1.4"
   },
   "engines": {
     "node": ">=18"
+  },
+  "overrides": {
+    "@observablehq/framework": {
+      "tar": "^8.0.2",
+      "glob": "^14.0.6",
+      "esbuild": "^0.28.1",
+      "ws": "^8.22.3",
+      "cross-spawn": "^7.0.7",
+      "@rollup/plugin-commonjs": {
+        "glob": "^8.1.0"
+      },
+      "tsx": {
+        "esbuild": "~0.25.0"
+      }
+    }
   }
 }
